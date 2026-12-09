@@ -1,0 +1,4 @@
+Structured Query Language
+SELECT * FROM users;
+The SQL standard describes the language.
+QSort is a fast sorting algorithm.

@@ -1,0 +1,5 @@
+Structured query language
+select * from users;
+Letters S and Q are separated here: S Q, Q S.
+This line ends with the letter S
+Q starts the next line
